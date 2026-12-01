@@ -11,7 +11,7 @@
     "@stylistic/eslint-plugin-js": "^4.2.0",
     "esbuild": "^0.25.11",
     "eslint": "^9.23.0",
-    "glob": "^11.0.3",
+    "glob": "^14.0.6",
     "globals": "^16.0.0",
     "postcss": "^8.4.29",
     "postcss-flexbugs-fixes": "^5.0.2",
